@@ -6,7 +6,7 @@ The course is delivered using a combination of online tasks, face-to-face instru
 
 ## Flipped Classroom Model
 
-Most of the traditional instruction will be done at home via online reading and exercises. In class time will be spent reviewing concepts, answering questions, walking through live-coding examples, and working on small programming tasks called studios.
+Most of the traditional instruction will be done at independently during scheduled "prep work time". During this time students will complete the assigned online reading and exercises. In-class time will be spent reviewing concepts, answering questions, walking through live-coding examples, and working on small programming tasks called studios.
 
 ## Course Goals
 
